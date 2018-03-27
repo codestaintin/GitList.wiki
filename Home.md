@@ -1,3 +1,9 @@
-# Project Wiki
+# Welcome to Gitlsit Wiki
 
-This wiki contains guidelines used during the course of this project
+**#Table Of Contents**
+
+***
+
+1. Branch Naming Convention
+2. Commit Message Convention
+3. Pull Request Naming and Description Convention
